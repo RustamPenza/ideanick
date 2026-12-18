@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom"
 import { TrcpProvider } from "./lib/trpc"
 import { AllIdeasPage } from './pages/AllIdeasPage'
 import { ViewIdeaPage } from "./pages/ViewIdeaPage"
-import { getViewIdeaRoute } from "./lib/routes"
+import { getViewIdeaRoute, viewIdeaRouteParams } from "./lib/routes"
 
 export const App = () => {
   return (
@@ -10,7 +10,7 @@ export const App = () => {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<AllIdeasPage />} />
-          <Route path={getViewIdeaRoute({ideaNick: ':ideaNick'})} element={<ViewIdeaPage />} />
+          <Route path={getViewIdeaRoute(viewIdeaRouteParams)} element={<ViewIdeaPage />} />
         </Routes>
       </BrowserRouter>
     </TrcpProvider>
