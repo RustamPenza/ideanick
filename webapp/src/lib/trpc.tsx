@@ -17,15 +17,15 @@ const queryClient = new QueryClient({
 const trpcClient = trpc.createClient({
   links: [
     httpBatchLink({
-        url: 'http://localhost:3000/trpc',
+      url: 'http://localhost:3000/trpc',
     }),
   ],
 })
 
-export const TrcpProvider = ({children}: {children: React.ReactNode}) => {
+export const TrcpProvider = ({ children }: { children: React.ReactNode }) => {
   return (
     <trpc.Provider client={trpcClient} queryClient={queryClient}>
-        <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+      <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
     </trpc.Provider>
   )
 }
