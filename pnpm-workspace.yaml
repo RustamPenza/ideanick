@@ -1,3 +1,5 @@
 packages:
   - backend
   - webapp
+allowBuilds:
+  '@parcel/watcher': true
