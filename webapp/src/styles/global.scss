@@ -1,4 +1,4 @@
-@import '../../node_modules/reset-css/sass/_reset.scss';
+@import '../../node_modules/reset-css/sass/_reset';
 @import './_vars.scss';
 
 html,
@@ -9,7 +9,6 @@ body,
   width: 100%;
   position: relative;
 }
-
 body {
   font-family: $defaultFontFamily;
   font-size: $defaultFontSize;
